@@ -2,6 +2,8 @@ Abridged comes with a data-driven system for adding bridge variants, known as _b
 
 Bridge configs are stored in the `abridged/bring_config` folder of the data/(namespace) folder. This means that a bridge config with the identifier `foo:bar` is stored in `data/foo/abridged/bring_config/bar.json`.
 
+You can view the built-in configs [here](https://github.com/Apollounknowndev/abridged/tree/main/src/common/main/resources/data/abridged/abridged/bridge_config).
+
 ---
 
 ```json
